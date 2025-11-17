@@ -1,0 +1,15 @@
+<div class="container">
+    <h1>Crear personaje</h1>
+    <div class="form-group">
+        <form #crearalumnoForm="ngForm">
+            <input #cajaidpersonaje name="cajaidpersonaje" type="text" placeholder="idPersonaje (se asigna automaticamente)" class="form-control" disabled>
+            <input #cajanombre name="cajanombre" type="text" placeholder="Nombre" class="form-control">
+            <input #cajaimagen name="cajaimagen" type="text" placeholder="Imagen" class="form-control">
+            <select name="selectidSerie" #selectidSerie class="form-control">
+            @for (serie of series; track serie) {
+                    <option value="{{serie.idSerie}}">{{serie.nombre}}</option>
+                }
+            </select>
+            <button (click)="createPersonaje()" class="btn btn-primary">Crear</button>
+        </form>
+</div>

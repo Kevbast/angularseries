@@ -1,0 +1,23 @@
+<div>
+    <h1>Tabla de personajes de la serie</h1>
+    <button class="btn btn-success" [routerLink]="['/detailsserie',idSerierecibida]">Volver a Serie</button>
+    <div class="table-responsive">
+    <table class="table table-primary">
+        <thead>
+            <tr>
+                <th scope="col">Personaje</th>
+                <th scope="col">Imagen</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            @for (personaje of personajes; track personaje) {
+            <tr>
+                <td>{{personaje.nombre}}</td>
+                <td> <img src="{{personaje.imagen}}" style="width: 200px; height: 150px;" /></td>
+            </tr>
+            }
+        </tbody>
+    </table>
+  </div>
+</div>
